@@ -1,0 +1,566 @@
+/* ========================================
+       RESET & BASE STYLES
+       ======================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    /* ========================================
+       LAYOUT CONTAINER
+       ======================================== */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ========================================
+       BUTTONS
+       ======================================== */
+    .btn {
+      display: inline-block;
+      padding: 0.875rem 2rem;
+      background-color: #000;
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      border-radius: 8px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #1a1a1a;
+      transform: translateY(-1px);
+    }
+
+    .btn--secondary {
+      background-color: #f3f4f6;
+      color: #1a1a1a;
+      border: 1px solid #e5e7eb;
+    }
+
+    .btn--secondary:hover {
+      background-color: #e5e7eb;
+    }
+
+    /* ========================================
+       HERO SECTION
+       ======================================== */
+    .hero {
+      padding: 4rem 0;
+      background-color: #fff;
+    }
+
+    .hero__container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+    }
+
+    .hero__content {
+      flex: 1;
+    }
+
+    .hero__content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .hero__content p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .hero__buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .hero__image {
+      flex: 1;
+    }
+
+    .hero__image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+    }
+
+    /* ========================================
+       WHY CHOOSE US SECTION
+       ======================================== */
+    .why-choose-us {
+      padding: 4rem 0;
+      background-color: #f9f9f9;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title p {
+      font-size: 1rem;
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* ========================================
+       BENEFIT CARDS
+       ======================================== */
+    .benefit-cards {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .benefit-card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 360px;
+      padding: 3rem 2rem 2.5rem;
+      border-radius: 20px;
+      text-align: center;
+      transition: transform 0.2s ease;
+      border: 2px solid transparent;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .benefit-card:nth-child(1) {
+      background-color: #d4e4ff;
+      border-color: #b8d4ff;
+    }
+
+    .benefit-card:nth-child(2) {
+      background-color: #c8f5dd;
+      border-color: #a8edc4;
+    }
+
+    .benefit-card:nth-child(3) {
+      background-color: #e8d9ff;
+      border-color: #d6c1ff;
+    }
+
+    /* Icon Styles */
+    .benefit-card::before {
+      content: "";
+      display: inline-block;
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+    }
+
+    .benefit-card:nth-child(1)::before {
+      background-color: #0066ff;
+    }
+
+    .benefit-card:nth-child(2)::before {
+      background-color: #00a86b;
+    }
+
+    .benefit-card:nth-child(3)::before {
+      background-color: #9333ea;
+    }
+
+    .benefit-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #1a1a1a;
+    }
+
+    .benefit-card p {
+      font-size: 0.95rem;
+      color: #4a5568;
+      line-height: 1.6;
+    }
+
+    /* ========================================
+       MORE BENEFITS (IMAGE + CONTENT)
+       ======================================== */
+    .more-benefits {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .more-benefits__image {
+      flex: 1;
+    }
+
+    .more-benefits__image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+    }
+
+    .more-benefits__content {
+      flex: 1;
+    }
+
+    .more-benefits__content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+
+    .benefit-item {
+      margin-bottom: 1.75rem;
+      padding-left: 1.5rem;
+      border-left: 4px solid #000;
+      position: relative;
+    }
+
+    .benefit-item h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    .benefit-item p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ========================================
+       TESTIMONIALS SECTION
+       ======================================== */
+    .testimonials {
+      padding: 4rem 0;
+      background-color: #fff;
+    }
+
+    .testimonials__reviews {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .testimonial-card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 350px;
+      background-color: #fff;
+      border: 2px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: left;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .testimonial-card:nth-child(1) {
+      background-color: #e8f4ff;
+    }
+
+    .testimonial-card:nth-child(2) {
+      background-color: #e6fef0;
+    }
+
+    .testimonial-card:nth-child(3) {
+      background-color: #f5f0ff;
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-card__avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .testimonial-info {
+      flex: 1;
+    }
+
+    .testimonial-card__name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      color: #1a1a1a;
+    }
+
+    .testimonial-card__achievement {
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+
+    .testimonial-card__quote {
+      font-size: 0.95rem;
+      color: #374151;
+      line-height: 1.6;
+    }
+
+    /* ========================================
+       STATS
+       ======================================== */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      padding: 3rem 2rem;
+      background-color: #f3f4f6;
+      border-radius: 16px;
+      margin-top: 3rem;
+    }
+
+    .stat-box {
+      text-align: center;
+      min-width: 150px;
+    }
+
+    .stat-box h3 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: #000;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-box p {
+      font-size: 1rem;
+      color: #4b5563;
+      font-weight: 500;
+    }
+
+    /* ========================================
+       MEMBERSHIP FORM SECTION
+       ======================================== */
+    .membership-form {
+      padding: 4rem 0;
+      background-color: #f9f9f9;
+    }
+
+    .membership-form__wrapper {
+      max-width: 700px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 3rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      border: 1px solid #f0f0f0;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      flex: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.875rem 1rem;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s ease;
+      background-color: #fff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #000;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-submit {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .form-submit .btn {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1rem;
+    }
+
+    .form-terms {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+      margin-top: 1rem;
+    }
+
+    /* ========================================
+       FOOTER
+       ======================================== */
+    .footer {
+      background-color: #111;
+      color: #fff;
+      padding: 3rem 0 1.5rem;
+    }
+
+    .footer__container {
+      display: flex;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .footer__section {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .footer__section h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer__section p {
+      color: #bbb;
+      line-height: 1.6;
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .footer__section a {
+      color: #bbb;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer__section a:hover {
+      color: #fff;
+    }
+
+    .footer__links ul {
+      list-style: none;
+    }
+
+    .footer__links li {
+      margin-bottom: 0.5rem;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid #333;
+      padding-top: 1.5rem;
+      text-align: center;
+    }
+
+    .footer__bottom p {
+      font-size: 0.875rem;
+      color: #888;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer__bottom a {
+      color: #888;
+      text-decoration: none;
+    }
+
+    .footer__bottom a:hover {
+      color: #fff;
+    }
+
+    /* ========================================
+       RESPONSIVE DESIGN
+       ======================================== */
+    @media (max-width: 768px) {
+      .hero__container {
+        flex-direction: column;
+      }
+
+      .hero__content h1 {
+        font-size: 2rem;
+      }
+
+      .hero__buttons {
+        flex-direction: column;
+      }
+
+      .benefit-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .more-benefits {
+        flex-direction: column;
+      }
+
+      .testimonials__reviews {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .stats {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .form-row {
+        flex-direction: column;
+      }
+
+      .footer__container {
+        flex-direction: column;
+      }
+    }
